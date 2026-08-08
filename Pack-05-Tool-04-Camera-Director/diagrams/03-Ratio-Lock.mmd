@@ -1,0 +1,9 @@
+flowchart TD
+ R[Requested Ratio] --> L{Hard lock?}
+ L -->|Yes| V[Validate Runtime Support]
+ V -->|Supported| P[Payload same ratio]
+ V -->|Unsupported| B[BLOCK]
+ P --> Q{Preview matches?}
+ Q -->|Yes| E[Export]
+ Q -->|No| B
+ L -->|No| D[Use project default]

@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "modes": [
+    "locked",
+    "tripod_like",
+    "gimbal_smooth",
+    "controlled_handheld",
+    "natural_micro_motion"
+  ]
+}

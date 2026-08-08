@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "angles": [
+    "front",
+    "eye_level",
+    "slightly_low",
+    "low",
+    "slightly_high",
+    "high",
+    "three_quarter_front",
+    "profile",
+    "three_quarter_rear",
+    "rear"
+  ]
+}

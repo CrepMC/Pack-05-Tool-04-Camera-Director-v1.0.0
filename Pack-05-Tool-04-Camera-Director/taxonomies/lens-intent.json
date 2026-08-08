@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "bands": [
+    {
+      "id": "ultra_wide",
+      "hint": "<20mm-equivalent",
+      "risk": "high_distortion"
+    },
+    {
+      "id": "wide",
+      "hint": "20-35mm-equivalent",
+      "risk": "moderate_distortion"
+    },
+    {
+      "id": "normal",
+      "hint": "35-55mm-equivalent",
+      "risk": "balanced"
+    },
+    {
+      "id": "short_tele",
+      "hint": "55-85mm-equivalent",
+      "risk": "compressed"
+    },
+    {
+      "id": "tele",
+      "hint": ">85mm-equivalent",
+      "risk": "high_compression"
+    }
+  ]
+}

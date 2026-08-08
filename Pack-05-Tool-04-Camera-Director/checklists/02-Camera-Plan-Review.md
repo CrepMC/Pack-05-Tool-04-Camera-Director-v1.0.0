@@ -1,0 +1,14 @@
+# Camera Plan Review
+- [ ] Ratio correct.
+- [ ] Ratio lock correct.
+- [ ] Portrait/landscape orientation consistent.
+- [ ] Product-critical regions visible.
+- [ ] No forbidden crop.
+- [ ] Start state correct.
+- [ ] End state correct.
+- [ ] Lens distortion risk acceptable.
+- [ ] Movement appropriate.
+- [ ] No digital zoom if forbidden.
+- [ ] Stabilization defined.
+- [ ] Continuity defined.
+- [ ] No T05/T06/T07 leakage.

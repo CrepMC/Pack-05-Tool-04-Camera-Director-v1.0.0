@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CameraPhase",
+  "type": "object",
+  "required": [
+    "phase_id",
+    "purpose",
+    "framing_intent",
+    "movement_intent",
+    "transition_to_next"
+  ],
+  "properties": {
+    "phase_id": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "framing_intent": {
+      "type": "string"
+    },
+    "movement_intent": {
+      "type": "string"
+    },
+    "transition_to_next": {
+      "type": "string"
+    },
+    "subject_motion_assumption": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

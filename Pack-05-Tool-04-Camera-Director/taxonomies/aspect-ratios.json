@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "ratios": [
+    {
+      "id": "9:16",
+      "orientation": "portrait"
+    },
+    {
+      "id": "4:5",
+      "orientation": "portrait"
+    },
+    {
+      "id": "1:1",
+      "orientation": "square"
+    },
+    {
+      "id": "16:9",
+      "orientation": "landscape"
+    },
+    {
+      "id": "21:9",
+      "orientation": "landscape"
+    }
+  ],
+  "rule": "Explicit ratio is a hard canvas constraint. Never silently fallback to 16:9."
+}

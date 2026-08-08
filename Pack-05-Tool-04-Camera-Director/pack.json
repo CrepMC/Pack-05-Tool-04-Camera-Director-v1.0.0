@@ -1,0 +1,13 @@
+{
+  "pack_id": "PACK_05_TOOL_04_CAMERA_DIRECTOR",
+  "name": "Tool 04 — Camera Director",
+  "version": "1.0.0",
+  "released_at": "2026-08-08",
+  "upstream": [
+    "T03_CREATIVE_DIRECTOR",
+    "T02_PRODUCT_DNA"
+  ],
+  "downstream": "T05_MOTION_DIRECTOR",
+  "primary_artifact": "CameraPlan",
+  "prompt_count": 3
+}

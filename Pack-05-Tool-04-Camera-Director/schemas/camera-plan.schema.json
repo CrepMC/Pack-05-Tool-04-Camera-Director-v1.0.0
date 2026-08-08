@@ -1,0 +1,301 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CameraPlan",
+  "type": "object",
+  "required": [
+    "artifact_id",
+    "artifact_type",
+    "schema_version",
+    "artifact_version",
+    "project_id",
+    "status",
+    "source_creative_brief_id",
+    "canvas",
+    "framing",
+    "lens",
+    "movement",
+    "start_state",
+    "end_state",
+    "continuity",
+    "visibility_constraints",
+    "camera_guards",
+    "risks",
+    "warnings"
+  ],
+  "properties": {
+    "artifact_id": {
+      "type": "string"
+    },
+    "artifact_type": {
+      "const": "CameraPlan"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "artifact_version": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "DRAFT",
+        "NEEDS_REVIEW",
+        "APPROVED",
+        "LOCKED"
+      ]
+    },
+    "source_creative_brief_id": {
+      "type": "string"
+    },
+    "canvas": {
+      "type": "object",
+      "required": [
+        "aspect_ratio",
+        "orientation",
+        "ratio_lock",
+        "safe_zone_policy"
+      ],
+      "properties": {
+        "aspect_ratio": {
+          "enum": [
+            "9:16",
+            "4:5",
+            "1:1",
+            "16:9",
+            "21:9"
+          ]
+        },
+        "orientation": {
+          "enum": [
+            "portrait",
+            "square",
+            "landscape"
+          ]
+        },
+        "ratio_lock": {
+          "type": "boolean"
+        },
+        "safe_zone_policy": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "framing": {
+      "type": "object",
+      "required": [
+        "primary_shot_size",
+        "subject_fit",
+        "headroom_policy",
+        "footroom_policy"
+      ],
+      "properties": {
+        "primary_shot_size": {
+          "type": "string"
+        },
+        "subject_fit": {
+          "type": "string"
+        },
+        "headroom_policy": {
+          "type": "string"
+        },
+        "footroom_policy": {
+          "type": "string"
+        },
+        "screen_zone": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "lens": {
+      "type": "object",
+      "required": [
+        "lens_intent",
+        "perspective_goal",
+        "distortion_policy"
+      ],
+      "properties": {
+        "lens_intent": {
+          "type": "string"
+        },
+        "equivalent_mm_hint": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "perspective_goal": {
+          "type": "string"
+        },
+        "distortion_policy": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "movement": {
+      "type": "object",
+      "required": [
+        "mode",
+        "speed_intent",
+        "tracking_target",
+        "relationship",
+        "zoom_policy",
+        "stabilization"
+      ],
+      "properties": {
+        "mode": {
+          "type": "string"
+        },
+        "speed_intent": {
+          "type": "string"
+        },
+        "tracking_target": {
+          "type": "string"
+        },
+        "relationship": {
+          "type": "string"
+        },
+        "zoom_policy": {
+          "enum": [
+            "forbidden",
+            "allowed",
+            "required",
+            "runtime_default"
+          ]
+        },
+        "stabilization": {
+          "type": "string"
+        },
+        "path_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "start_state": {
+      "$ref": "#/$defs/cameraState"
+    },
+    "end_state": {
+      "$ref": "#/$defs/cameraState"
+    },
+    "continuity": {
+      "type": "object",
+      "required": [
+        "mode",
+        "cuts_allowed",
+        "angle_jump_allowed"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "single_continuous_take",
+            "multi_shot"
+          ]
+        },
+        "cuts_allowed": {
+          "type": "boolean"
+        },
+        "angle_jump_allowed": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "visibility_constraints": {
+      "type": "object",
+      "required": [
+        "must_be_visible",
+        "crop_forbidden",
+        "screen_readability_priorities"
+      ],
+      "properties": {
+        "must_be_visible": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "crop_forbidden": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "screen_readability_priorities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "camera_guards": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "created_at": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "cameraState": {
+      "type": "object",
+      "required": [
+        "shot_size",
+        "subject_scale_intent",
+        "view_angle",
+        "camera_distance_intent"
+      ],
+      "properties": {
+        "shot_size": {
+          "type": "string"
+        },
+        "subject_scale_intent": {
+          "type": "string"
+        },
+        "view_angle": {
+          "type": "string"
+        },
+        "camera_distance_intent": {
+          "type": "string"
+        },
+        "composition_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

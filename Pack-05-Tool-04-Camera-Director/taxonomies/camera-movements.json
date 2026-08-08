@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "movements": [
+    "static",
+    "dolly_back",
+    "dolly_in",
+    "truck_left",
+    "truck_right",
+    "pan_left",
+    "pan_right",
+    "tilt_up",
+    "tilt_down",
+    "arc_left",
+    "arc_right",
+    "orbit_partial",
+    "gimbal_follow",
+    "locked_tracking"
+  ]
+}

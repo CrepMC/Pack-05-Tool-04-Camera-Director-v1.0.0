@@ -1,0 +1,100 @@
+{
+  "artifact_id": "art_camera_001",
+  "artifact_type": "CameraPlan",
+  "schema_version": "1.0.0",
+  "artifact_version": "1.0.0",
+  "project_id": "fashion_ad_001",
+  "status": "LOCKED",
+  "source_creative_brief_id": "art_creative_001",
+  "canvas": {
+    "aspect_ratio": "9:16",
+    "orientation": "portrait",
+    "ratio_lock": true,
+    "safe_zone_policy": "Full subject and critical products stay inside portrait safe region."
+  },
+  "framing": {
+    "primary_shot_size": "full_body",
+    "subject_fit": "full_body_required",
+    "headroom_policy": "stable comfortable margin",
+    "footroom_policy": "both feet visible with bottom margin",
+    "screen_zone": "central vertical product-readable zone"
+  },
+  "lens": {
+    "lens_intent": "normal",
+    "equivalent_mm_hint": 50,
+    "perspective_goal": "natural fashion-commercial proportions",
+    "distortion_policy": "avoid exaggerated wide-angle geometry"
+  },
+  "movement": {
+    "mode": "dolly_back",
+    "speed_intent": "smooth responsive",
+    "tracking_target": "primary_subject",
+    "relationship": "maintain readable subject scale as subject distance changes",
+    "zoom_policy": "forbidden",
+    "stabilization": "gimbal_smooth",
+    "path_notes": [
+      "No orbit",
+      "No random lateral drift",
+      "No digital zoom substitution"
+    ]
+  },
+  "start_state": {
+    "shot_size": "full_body",
+    "subject_scale_intent": "farther/smaller but readable",
+    "view_angle": "front",
+    "camera_distance_intent": "greater initial distance",
+    "composition_notes": [
+      "Full outfit visible"
+    ]
+  },
+  "end_state": {
+    "shot_size": "full_body",
+    "subject_scale_intent": "nearer/larger but still full-body",
+    "view_angle": "front",
+    "camera_distance_intent": "controlled closer relationship",
+    "composition_notes": [
+      "Feet remain visible",
+      "Stable final frame"
+    ]
+  },
+  "continuity": {
+    "mode": "single_continuous_take",
+    "cuts_allowed": false,
+    "angle_jump_allowed": false,
+    "notes": [
+      "Continuous path"
+    ]
+  },
+  "visibility_constraints": {
+    "must_be_visible": [
+      "collarless V-neck",
+      "shirt torso and polka-dot pattern",
+      "wide-leg pants",
+      "both feet"
+    ],
+    "crop_forbidden": [
+      "neckline",
+      "torso",
+      "pants legs",
+      "feet"
+    ],
+    "screen_readability_priorities": [
+      "shirt is visual hero",
+      "full outfit remains coherent"
+    ]
+  },
+  "camera_guards": [
+    "Do not output 16:9",
+    "Do not digitally zoom",
+    "Do not crop legs or feet",
+    "Do not orbit",
+    "Do not add abrupt angle changes"
+  ],
+  "risks": [
+    "Downstream runtime may approximate tracking"
+  ],
+  "warnings": [
+    "Exact focal-length behavior may be virtual/approximate"
+  ],
+  "created_at": "2026-08-08T04:00:00Z"
+}
