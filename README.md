@@ -20,6 +20,6 @@ Các lỗi pack phải ngăn:
 - camera motion xung đột với Motion Director.
 
 Ba prompt:
-1. `Prompt-01-Foundation-Canvas-Framing-and-Camera-Contract.md`
-2. `Prompt-02-Camera-Grammar-Movement-Lens-and-Constraint-Engine.md`
-3. `Prompt-03-Production-Hardening-Handoff-Validation-and-Release.md`
+1. [`Prompt-01-Foundation-Canvas-Framing-and-Camera-Contract.md`](./prompts/Prompt-01-Foundation-Canvas-Framing-and-Camera-Contract.md)
+2. [`Prompt-02-Camera-Grammar-Movement-Lens-and-Constraint-Engine.md`](./prompts/Prompt-02-Camera-Grammar-Movement-Lens-and-Constraint-Engine.md)
+3. [`Prompt-03-Production-Hardening-Handoff-Validation-and-Release.md`](./prompts/Prompt-03-Production-Hardening-Handoff-Validation-and-Release.md)
